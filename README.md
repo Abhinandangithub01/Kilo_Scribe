@@ -1,3 +1,6 @@
+<img width="1298" height="1143" alt="image" src="https://github.com/user-attachments/assets/2dddf629-c6dc-488a-9854-963c0a79b14e" />
+
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/Abhinandangithub01/Kilo_Scribe/main/kilo.gif" width="200" alt="Kilo Logo" />
 </p>
