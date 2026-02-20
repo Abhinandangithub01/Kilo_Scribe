@@ -126,6 +126,7 @@ export type NativeToolArgs = {
 	update_todo_list: { todos: string }
 	use_mcp_tool: { server_name: string; tool_name: string; arguments?: Record<string, unknown> }
 	write_to_file: { path: string; content: string }
+	scribe: { action: "generate" | "review"; path?: string }
 	// Add more tools as they are migrated to native protocol
 }
 
@@ -286,6 +287,7 @@ export const TOOL_DISPLAY_NAMES: Record<ToolName, string> = {
 	delete_file: "delete files",
 	report_bug: "report bug",
 	condense: "condense the current context window",
+	scribe: "generate and maintain documentation",
 	// kilocode_change start
 	search_and_replace: "apply changes using search and replace",
 	search_replace: "apply single search and replace",
@@ -314,7 +316,7 @@ export const TOOL_DISPLAY_NAMES: Record<ToolName, string> = {
 // Define available tool groups.
 export const TOOL_GROUPS: Record<ToolGroup, ToolGroupConfig> = {
 	read: {
-		tools: ["read_file", "fetch_instructions", "search_files", "list_files", "codebase_search"],
+		tools: ["read_file", "fetch_instructions", "search_files", "list_files", "codebase_search", "scribe"],
 	},
 	edit: {
 		tools: [
@@ -327,6 +329,7 @@ export const TOOL_GROUPS: Record<ToolGroup, ToolGroupConfig> = {
 			"delete_file", // kilocode_change
 			"new_rule", // kilocode_change
 			"generate_image",
+			"scribe",
 		],
 		customTools: ["search_and_replace", "search_replace", "edit_file", "apply_patch"],
 	},

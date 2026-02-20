@@ -40,6 +40,7 @@ export const toolNames = [
 	"report_bug",
 	"condense",
 	"delete_file",
+	"scribe",
 	// kilocode_change end
 	"update_todo_list",
 	"run_slash_command",

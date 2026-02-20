@@ -36,7 +36,8 @@
 - **Task Automation:** Kilo can automate repetitive coding tasks to save time..
 - **Automated Refactoring:** Kilo can refactor and improve existing code efficiently.
 - **MCP Server Marketplace**: Kilo can easily find, and use MCP servers to extend the agent capabilities.
-- **Multi Mode**: Plan with Architect, Code with Coder, and Debug with Debugger, and make your own custom modes.
+- **Scribe Mode**: Identify documentation debt and generate VitePress documentation sites with Mermaid architecture diagrams.
+- **Multi Mode**: Plan with Architect, Code with Coder, Debug with Debugger, and maintain docs with Scribe, or make your own custom modes.
 
 ## Get Started
 

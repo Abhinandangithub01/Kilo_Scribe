@@ -1,0 +1,874 @@
+{
+	"vscode-extension\\extension.ts": {
+		"hash": "f82ed9eb8f20891a8d6fccfd8f92a3c4",
+		"timestamp": 1771584094832
+	},
+	"src\\llm.ts": {
+		"hash": "09a6b268709c5b14bc77e375bd93db9a",
+		"timestamp": 1771584094834
+	},
+	"src\\index.ts": {
+		"hash": "adb734dba5158206cf0b7cb443ef5842",
+		"timestamp": 1771585510277
+	},
+	"src\\generator.ts": {
+		"hash": "de1eb79459590d649a5c47c064851ea3",
+		"timestamp": 1771584094838
+	},
+	"src\\cache.ts": {
+		"hash": "83f0919c0691e322d13d71564406d511",
+		"timestamp": 1771584094839
+	},
+	"vscode-extension\\node_modules\\undici-types\\websocket.d.ts": {
+		"hash": "91228aba7eb909d1309be857a226a4e2",
+		"timestamp": 1771584094842
+	},
+	"vscode-extension\\node_modules\\undici-types\\webidl.d.ts": {
+		"hash": "55618f468155d44d05bc0fb06d28c0bf",
+		"timestamp": 1771584094849
+	},
+	"vscode-extension\\node_modules\\undici-types\\readable.d.ts": {
+		"hash": "991aa11bdbd691033f032b1bc7270860",
+		"timestamp": 1771584094851
+	},
+	"vscode-extension\\node_modules\\undici-types\\proxy-agent.d.ts": {
+		"hash": "321d5b1a2213e7d5429fb7cdd9072671",
+		"timestamp": 1771584094855
+	},
+	"vscode-extension\\node_modules\\undici-types\\pool.d.ts": {
+		"hash": "dc411be227b146804e45a7c7d9ae8091",
+		"timestamp": 1771584094856
+	},
+	"vscode-extension\\node_modules\\undici-types\\pool-stats.d.ts": {
+		"hash": "b4793774428032adbb1f72c01de7235d",
+		"timestamp": 1771584094858
+	},
+	"vscode-extension\\node_modules\\undici-types\\patch.d.ts": {
+		"hash": "01467105154557f1c901eaa88d2d8216",
+		"timestamp": 1771584094859
+	},
+	"vscode-extension\\node_modules\\undici-types\\mock-pool.d.ts": {
+		"hash": "317a33fef1bd141b19b25b27db68064f",
+		"timestamp": 1771584094860
+	},
+	"vscode-extension\\node_modules\\undici-types\\mock-interceptor.d.ts": {
+		"hash": "ddfb39a5a672fa81117983065b60441c",
+		"timestamp": 1771584094861
+	},
+	"vscode-extension\\node_modules\\undici-types\\mock-errors.d.ts": {
+		"hash": "a290c45e38a1b22d3051dc00f66c9737",
+		"timestamp": 1771584094862
+	},
+	"vscode-extension\\node_modules\\undici-types\\mock-client.d.ts": {
+		"hash": "2813ffee59184637567514bb519474c7",
+		"timestamp": 1771584094863
+	},
+	"vscode-extension\\node_modules\\undici-types\\mock-agent.d.ts": {
+		"hash": "b5f6d0dff320ae46a6a3a57905047f49",
+		"timestamp": 1771584094864
+	},
+	"vscode-extension\\node_modules\\undici-types\\interceptors.d.ts": {
+		"hash": "55eb62e0204f881d86be0125325094f2",
+		"timestamp": 1771584094865
+	},
+	"vscode-extension\\node_modules\\undici-types\\index.d.ts": {
+		"hash": "478e68b66b520c994c6488f2f8fcb541",
+		"timestamp": 1771584094866
+	},
+	"vscode-extension\\node_modules\\undici-types\\header.d.ts": {
+		"hash": "2f958d08f007fef2312aa07afd3081a6",
+		"timestamp": 1771584094868
+	},
+	"vscode-extension\\node_modules\\undici-types\\handlers.d.ts": {
+		"hash": "254dc2f92b88ceb203965d463872700e",
+		"timestamp": 1771584094869
+	},
+	"vscode-extension\\node_modules\\undici-types\\global-origin.d.ts": {
+		"hash": "f6cf35ec60ec29abeb2d1c14dc052a7f",
+		"timestamp": 1771584094870
+	},
+	"vscode-extension\\node_modules\\undici-types\\global-dispatcher.d.ts": {
+		"hash": "680c80089cf88da94a60b3e415029a61",
+		"timestamp": 1771584094871
+	},
+	"vscode-extension\\node_modules\\undici-types\\formdata.d.ts": {
+		"hash": "39386778741817385fce8d9c3932f18a",
+		"timestamp": 1771584094872
+	},
+	"vscode-extension\\node_modules\\undici-types\\filereader.d.ts": {
+		"hash": "b7def95eb34682d3929712783855ffeb",
+		"timestamp": 1771584094874
+	},
+	"vscode-extension\\node_modules\\undici-types\\file.d.ts": {
+		"hash": "68147a2e0ae97b8353a8059a9958deec",
+		"timestamp": 1771584094875
+	},
+	"vscode-extension\\node_modules\\undici-types\\fetch.d.ts": {
+		"hash": "0c77de8f80495d9d9f9c73b7a1fa76c5",
+		"timestamp": 1771584094876
+	},
+	"vscode-extension\\node_modules\\undici-types\\errors.d.ts": {
+		"hash": "3507b97aa6643dee2cd214c7dfcb6e9d",
+		"timestamp": 1771584094877
+	},
+	"vscode-extension\\node_modules\\undici-types\\dispatcher.d.ts": {
+		"hash": "027cb19576746a102201ae908902d11e",
+		"timestamp": 1771584094878
+	},
+	"vscode-extension\\node_modules\\undici-types\\diagnostics-channel.d.ts": {
+		"hash": "5ab0162ed3d8d94aa6ecf489d7e8364a",
+		"timestamp": 1771584094879
+	},
+	"vscode-extension\\node_modules\\undici-types\\cookies.d.ts": {
+		"hash": "f86ef93ec349ef840a12a8286aec3491",
+		"timestamp": 1771584094880
+	},
+	"vscode-extension\\node_modules\\undici-types\\content-type.d.ts": {
+		"hash": "f4a3a88fbdfe8c6e025fa31e35fde097",
+		"timestamp": 1771584094881
+	},
+	"vscode-extension\\node_modules\\undici-types\\connector.d.ts": {
+		"hash": "3a3b97abbb203699e92aea7ebc896e49",
+		"timestamp": 1771584094882
+	},
+	"vscode-extension\\node_modules\\undici-types\\client.d.ts": {
+		"hash": "10c4fbb1b4e85b50eebe5263a3e7ef7a",
+		"timestamp": 1771584094883
+	},
+	"vscode-extension\\node_modules\\undici-types\\cache.d.ts": {
+		"hash": "67057345733fb2501ca51a4af4d3182b",
+		"timestamp": 1771584094885
+	},
+	"vscode-extension\\node_modules\\undici-types\\balanced-pool.d.ts": {
+		"hash": "82d11e80ae64707132f6c46202333543",
+		"timestamp": 1771584094886
+	},
+	"vscode-extension\\node_modules\\undici-types\\api.d.ts": {
+		"hash": "0bbc8e033677a246d3558be35aad290b",
+		"timestamp": 1771584094887
+	},
+	"vscode-extension\\node_modules\\undici-types\\agent.d.ts": {
+		"hash": "d1b6063c1661137c9ae1fbd327553bb5",
+		"timestamp": 1771584094888
+	},
+	"vscode-extension\\node_modules\\@types\\vscode\\index.d.ts": {
+		"hash": "55a954593e337e6ab9779813828aeae2",
+		"timestamp": 1771584094893
+	},
+	"vscode-extension\\node_modules\\@types\\node\\zlib.d.ts": {
+		"hash": "01bbf9fbec253b9922a98688f79dfe2a",
+		"timestamp": 1771584094898
+	},
+	"vscode-extension\\node_modules\\@types\\node\\worker_threads.d.ts": {
+		"hash": "626c455aca17ad0bbdb2ce9e589edadb",
+		"timestamp": 1771584094899
+	},
+	"vscode-extension\\node_modules\\@types\\node\\wasi.d.ts": {
+		"hash": "966b78031bbf3d7b875d828e45bd6589",
+		"timestamp": 1771584094900
+	},
+	"vscode-extension\\node_modules\\@types\\node\\vm.d.ts": {
+		"hash": "27347d868fb6c44e21124f09d5bd5318",
+		"timestamp": 1771584094901
+	},
+	"vscode-extension\\node_modules\\@types\\node\\v8.d.ts": {
+		"hash": "c9379e45ad5b51ded45d8a2a12c7e083",
+		"timestamp": 1771584094903
+	},
+	"vscode-extension\\node_modules\\@types\\node\\util.d.ts": {
+		"hash": "352e0f31187958b33133a0be340d2755",
+		"timestamp": 1771584094904
+	},
+	"vscode-extension\\node_modules\\@types\\node\\url.d.ts": {
+		"hash": "d383d220ff528730ef234c71dfb845cf",
+		"timestamp": 1771584094906
+	},
+	"vscode-extension\\node_modules\\@types\\node\\tty.d.ts": {
+		"hash": "c008fa256709084f0a246b6dc6d01a0f",
+		"timestamp": 1771584094908
+	},
+	"vscode-extension\\node_modules\\@types\\node\\trace_events.d.ts": {
+		"hash": "b2bd5ede3871267dc65171c4a0dc803a",
+		"timestamp": 1771584094909
+	},
+	"vscode-extension\\node_modules\\@types\\node\\tls.d.ts": {
+		"hash": "eb26faeeccc7ea2bd4efea2c5c8adf42",
+		"timestamp": 1771584094910
+	},
+	"vscode-extension\\node_modules\\@types\\node\\timers.d.ts": {
+		"hash": "65442f9c86f76f9db96a2b7b0a521982",
+		"timestamp": 1771584094911
+	},
+	"vscode-extension\\node_modules\\@types\\node\\test.d.ts": {
+		"hash": "7131e6f5cfebd52f7d83e7a7bfdcfdab",
+		"timestamp": 1771584094912
+	},
+	"vscode-extension\\node_modules\\@types\\node\\string_decoder.d.ts": {
+		"hash": "3cb22b5f9b1ebfa091833c353da359cb",
+		"timestamp": 1771584094913
+	},
+	"vscode-extension\\node_modules\\@types\\node\\stream.d.ts": {
+		"hash": "e8cd7fccfa4d394643b691c15864c1d9",
+		"timestamp": 1771584094915
+	},
+	"vscode-extension\\node_modules\\@types\\node\\repl.d.ts": {
+		"hash": "60c53821c502c6f1e71028863bae516f",
+		"timestamp": 1771584094916
+	},
+	"vscode-extension\\node_modules\\@types\\node\\readline.d.ts": {
+		"hash": "986f8d65cf0f86d905cced834af743c0",
+		"timestamp": 1771584094917
+	},
+	"vscode-extension\\node_modules\\@types\\node\\querystring.d.ts": {
+		"hash": "008fac1241fa6b9649a8b8e4958f1ad0",
+		"timestamp": 1771584094918
+	},
+	"vscode-extension\\node_modules\\@types\\node\\punycode.d.ts": {
+		"hash": "d897b8635ebefcb25be68f30687b3158",
+		"timestamp": 1771584094919
+	},
+	"vscode-extension\\node_modules\\@types\\node\\process.d.ts": {
+		"hash": "dda53bd17466cd60bfba5320619bff14",
+		"timestamp": 1771584094921
+	},
+	"vscode-extension\\node_modules\\@types\\node\\perf_hooks.d.ts": {
+		"hash": "951b2491ca5f489a17293f6db0b6096c",
+		"timestamp": 1771584094922
+	},
+	"vscode-extension\\node_modules\\@types\\node\\path.d.ts": {
+		"hash": "f8722313f7044c705b09281dbd03307d",
+		"timestamp": 1771584094924
+	},
+	"vscode-extension\\node_modules\\@types\\node\\os.d.ts": {
+		"hash": "7219f97bc9d6a4289124fac7a01a4896",
+		"timestamp": 1771584094925
+	},
+	"vscode-extension\\node_modules\\@types\\node\\net.d.ts": {
+		"hash": "365be4dd2e49cb5f84db225bbb2de478",
+		"timestamp": 1771584094926
+	},
+	"vscode-extension\\node_modules\\@types\\node\\module.d.ts": {
+		"hash": "935c85029704a7f846497f936fd022a8",
+		"timestamp": 1771584094927
+	},
+	"vscode-extension\\node_modules\\@types\\node\\inspector.generated.d.ts": {
+		"hash": "0f0e5689f6109f1335e92d5899e311e1",
+		"timestamp": 1771584094928
+	},
+	"vscode-extension\\node_modules\\@types\\node\\index.d.ts": {
+		"hash": "51d786f6e959feaf4aec2abd20263d30",
+		"timestamp": 1771584094930
+	},
+	"vscode-extension\\node_modules\\@types\\node\\https.d.ts": {
+		"hash": "90ffae86eccb861efe8bd0f48ba4164e",
+		"timestamp": 1771584094931
+	},
+	"vscode-extension\\node_modules\\@types\\node\\http2.d.ts": {
+		"hash": "50e9f9c7586dfe8bc22c70ec69d780d5",
+		"timestamp": 1771584094932
+	},
+	"vscode-extension\\node_modules\\@types\\node\\http.d.ts": {
+		"hash": "66b072827a405246eda31f4c84291d68",
+		"timestamp": 1771584094934
+	},
+	"vscode-extension\\node_modules\\@types\\node\\globals.typedarray.d.ts": {
+		"hash": "26c569b05331eb78895b426d5b1f4cc6",
+		"timestamp": 1771584094935
+	},
+	"vscode-extension\\node_modules\\@types\\node\\globals.d.ts": {
+		"hash": "e835b62604cf3f7a3ec43cc842ffa321",
+		"timestamp": 1771584094937
+	},
+	"vscode-extension\\node_modules\\@types\\node\\fs.d.ts": {
+		"hash": "751011dc8e1173ebf810ebe546006d73",
+		"timestamp": 1771584094939
+	},
+	"vscode-extension\\node_modules\\@types\\node\\events.d.ts": {
+		"hash": "013832e68cb85ff4d8fb53bb6006773b",
+		"timestamp": 1771584094941
+	},
+	"vscode-extension\\node_modules\\@types\\node\\domain.d.ts": {
+		"hash": "712887e86dc381fb602efcca1088435f",
+		"timestamp": 1771584094942
+	},
+	"vscode-extension\\node_modules\\@types\\node\\dns.d.ts": {
+		"hash": "877c754f6d086b61bee61e8c26e119d9",
+		"timestamp": 1771584094943
+	},
+	"vscode-extension\\node_modules\\@types\\node\\diagnostics_channel.d.ts": {
+		"hash": "a697711abde98c1018bcaea3cb7d22be",
+		"timestamp": 1771584094945
+	},
+	"vscode-extension\\node_modules\\@types\\node\\dgram.d.ts": {
+		"hash": "7a4697d2eca2f859f7d34339204d7a08",
+		"timestamp": 1771584094946
+	},
+	"vscode-extension\\node_modules\\@types\\node\\crypto.d.ts": {
+		"hash": "61f156f50c99977f58dc43279077a35d",
+		"timestamp": 1771584094948
+	},
+	"vscode-extension\\node_modules\\@types\\node\\constants.d.ts": {
+		"hash": "44d59585f727dcec8906e11a585a49d0",
+		"timestamp": 1771584094950
+	},
+	"vscode-extension\\node_modules\\@types\\node\\console.d.ts": {
+		"hash": "972bd2bdd4df422be8a19c133174c4d6",
+		"timestamp": 1771584094951
+	},
+	"vscode-extension\\node_modules\\@types\\node\\cluster.d.ts": {
+		"hash": "2bbaddf27e47e10065374ee4e5d26d55",
+		"timestamp": 1771584094952
+	},
+	"vscode-extension\\node_modules\\@types\\node\\child_process.d.ts": {
+		"hash": "2eae098ecf743c0548001b6bf85cd6af",
+		"timestamp": 1771584094954
+	},
+	"vscode-extension\\node_modules\\@types\\node\\buffer.d.ts": {
+		"hash": "7780435f615919e8befdf55f63ac0ce1",
+		"timestamp": 1771584094955
+	},
+	"vscode-extension\\node_modules\\@types\\node\\buffer.buffer.d.ts": {
+		"hash": "dd30dff8551b0918c2d4cea9ccd3d656",
+		"timestamp": 1771584094957
+	},
+	"vscode-extension\\node_modules\\@types\\node\\async_hooks.d.ts": {
+		"hash": "431d94916b55558ec970d2bc7bf63963",
+		"timestamp": 1771584094958
+	},
+	"vscode-extension\\node_modules\\@types\\node\\assert.d.ts": {
+		"hash": "f33e335cd7dca10c4a9b5842eec1cec3",
+		"timestamp": 1771584094960
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\_typingsInstaller.js": {
+		"hash": "4e294a77c4bebb47341829b77b47ed56",
+		"timestamp": 1771584094961
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\_tsserver.js": {
+		"hash": "7d06706ef470a1768f9a349de48b3a1e",
+		"timestamp": 1771584094963
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\_tsc.js": {
+		"hash": "420bbf5e4928d5a32a23bcf3a5df9360",
+		"timestamp": 1771584094980
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\watchGuard.js": {
+		"hash": "51e82fd6481892c99f3e8069bb6f7537",
+		"timestamp": 1771584095009
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\typingsInstaller.js": {
+		"hash": "15bd4914b80d1768566e7f0134ce1ff6",
+		"timestamp": 1771584095010
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\typescript.js": {
+		"hash": "40628eb7e6258f124018d8c2bfb2155a",
+		"timestamp": 1771584095040
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\typescript.d.ts": {
+		"hash": "41c82defe63c19429b488c0b817102aa",
+		"timestamp": 1771584095110
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\tsserverlibrary.js": {
+		"hash": "02c80026906b7590d6e08dcdad559046",
+		"timestamp": 1771584095113
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\tsserverlibrary.d.ts": {
+		"hash": "9377788b6f941f024625a062e9a7c2da",
+		"timestamp": 1771584095114
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\tsserver.js": {
+		"hash": "19138233fa28f77e9396885bd0127cdb",
+		"timestamp": 1771584095116
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\tsc.js": {
+		"hash": "967000e37869e3baf50a02b2a81a86b6",
+		"timestamp": 1771584095117
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.webworker.iterable.d.ts": {
+		"hash": "1b82845d07b6862599eeb66877d14001",
+		"timestamp": 1771584095118
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.webworker.importscripts.d.ts": {
+		"hash": "68c06bd3b8ae7d7f94f2ca26016d14b9",
+		"timestamp": 1771584095120
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.webworker.d.ts": {
+		"hash": "32abffa170559d7aeeea374792bcf2b8",
+		"timestamp": 1771584095125
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.webworker.asynciterable.d.ts": {
+		"hash": "1c9de70f3ffda4177518eb23e7f5173e",
+		"timestamp": 1771584095129
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.scripthost.d.ts": {
+		"hash": "7b0d9dc5ea469daa4f54990015c8362e",
+		"timestamp": 1771584095130
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.esnext.sharedmemory.d.ts": {
+		"hash": "eade0af6acfe1458710a805b19f0453c",
+		"timestamp": 1771584095131
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.esnext.promise.d.ts": {
+		"hash": "c90ade5cbcd2f8edf58f0aeb6d7f9cb2",
+		"timestamp": 1771584095133
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.esnext.iterator.d.ts": {
+		"hash": "8e768d5674071e6714534211ffa62aa2",
+		"timestamp": 1771584095134
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.esnext.intl.d.ts": {
+		"hash": "3d35543eb3f8773aea409e12dd8de573",
+		"timestamp": 1771584095135
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.esnext.full.d.ts": {
+		"hash": "f77b8dc33451a008b31acf5910ec7628",
+		"timestamp": 1771584095137
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.esnext.float16.d.ts": {
+		"hash": "24fe0f7e8e84868dfc146d6ac0c83857",
+		"timestamp": 1771584095138
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.esnext.error.d.ts": {
+		"hash": "433d8ac2eb3de08b2e3add7883f0affa",
+		"timestamp": 1771584095140
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.esnext.disposable.d.ts": {
+		"hash": "3c8e266fd96bd0a0692c8979f72f252c",
+		"timestamp": 1771584095141
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.esnext.decorators.d.ts": {
+		"hash": "eadb639691de81bff7c9d9c83457681e",
+		"timestamp": 1771584095142
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.esnext.d.ts": {
+		"hash": "0806a1e5f00b92006d1717776ae087e6",
+		"timestamp": 1771584095143
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.esnext.collection.d.ts": {
+		"hash": "097d24afb6ec528446bce7a6f9041db2",
+		"timestamp": 1771584095144
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.esnext.array.d.ts": {
+		"hash": "7905b5b4f4e198aed0e229b0ad0aff6a",
+		"timestamp": 1771584095145
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es6.d.ts": {
+		"hash": "e4b2732f3d5bc0f0355c8330d881ae3b",
+		"timestamp": 1771584095146
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es5.d.ts": {
+		"hash": "4e602a10db77a14b9981ca8be8bc3b6f",
+		"timestamp": 1771584095149
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2024.string.d.ts": {
+		"hash": "e040e2eaaa004d3a273c44c537893e6e",
+		"timestamp": 1771584095151
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2024.sharedmemory.d.ts": {
+		"hash": "97850a38beac2645bd202e10f944f1f5",
+		"timestamp": 1771584095153
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2024.regexp.d.ts": {
+		"hash": "8010ab3e49b93fa8601ec718ca26ba46",
+		"timestamp": 1771584095155
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2024.promise.d.ts": {
+		"hash": "cab7d8eb607fc308e7fafa9175e4ebf5",
+		"timestamp": 1771584095156
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2024.object.d.ts": {
+		"hash": "c9f9f74c5e9cb187fc6483a73c0d6692",
+		"timestamp": 1771584095157
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2024.full.d.ts": {
+		"hash": "ca70b7f2f3d09df0fa9577346ac87edb",
+		"timestamp": 1771584095159
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2024.d.ts": {
+		"hash": "ebb6a39ffa411027c89f8e847882cdf9",
+		"timestamp": 1771584095160
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2024.collection.d.ts": {
+		"hash": "71d4d249d50cac37e2afd7c555f461f7",
+		"timestamp": 1771584095161
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2024.arraybuffer.d.ts": {
+		"hash": "2c2ae8d94d2eac1e03f868c0006d359c",
+		"timestamp": 1771584095163
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2023.intl.d.ts": {
+		"hash": "02c58eac49395532b64d25759ac1ad5b",
+		"timestamp": 1771584095164
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2023.full.d.ts": {
+		"hash": "1afbc1060fa16560213c9df7404c5fac",
+		"timestamp": 1771584095166
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2023.d.ts": {
+		"hash": "68899e25d09c1695ebe3177328a693d2",
+		"timestamp": 1771584095168
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2023.collection.d.ts": {
+		"hash": "4329127569c470836542d51032073e1e",
+		"timestamp": 1771584095169
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2023.array.d.ts": {
+		"hash": "b73dcad9f0c2acbcc9f83d00727dfe33",
+		"timestamp": 1771584095171
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2022.string.d.ts": {
+		"hash": "80f6b0157d0f3ce4e24419d50fbd8603",
+		"timestamp": 1771584095173
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2022.regexp.d.ts": {
+		"hash": "9739161a9c0cdf78aec25f51fa476444",
+		"timestamp": 1771584095174
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2022.object.d.ts": {
+		"hash": "1c59e0c8f186b280173df59ca9874526",
+		"timestamp": 1771584095176
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2022.intl.d.ts": {
+		"hash": "8ef2a3c3ac7c7822c880f782796a6457",
+		"timestamp": 1771584095177
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2022.full.d.ts": {
+		"hash": "883bb095e8a90e4585dcee98d1140c6c",
+		"timestamp": 1771584095179
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2022.error.d.ts": {
+		"hash": "3f8e5ceb8045d977023537ea2b218445",
+		"timestamp": 1771584095180
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2022.d.ts": {
+		"hash": "a0d58982e65e7bf50c55ae9e1acca8e4",
+		"timestamp": 1771584095181
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2022.array.d.ts": {
+		"hash": "9368ed110a15c491c9c69466bcbd85cc",
+		"timestamp": 1771584095183
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2021.weakref.d.ts": {
+		"hash": "9ec29e1630958232f97fbe5dfd5d857c",
+		"timestamp": 1771584095186
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2021.string.d.ts": {
+		"hash": "63c4759296fa38cf8320e8d64d1786d5",
+		"timestamp": 1771584095188
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2021.promise.d.ts": {
+		"hash": "30f5cdce5cc7fd6a50fe2ef0966cd333",
+		"timestamp": 1771584095190
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2021.intl.d.ts": {
+		"hash": "68dca7ef83e17ef61c84c93618b582cb",
+		"timestamp": 1771584095192
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2021.full.d.ts": {
+		"hash": "3d14ce50ed96b12252e7b05cd2a3c6d9",
+		"timestamp": 1771584095194
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2021.d.ts": {
+		"hash": "51da727159b146e0ec2a8ea3f1c55898",
+		"timestamp": 1771584095197
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2020.symbol.wellknown.d.ts": {
+		"hash": "bd05ed87202fc3b62206e4d1359a36c7",
+		"timestamp": 1771584095198
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2020.string.d.ts": {
+		"hash": "36e98052a1f24a39b9842fbcacf4fbce",
+		"timestamp": 1771584095201
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2020.sharedmemory.d.ts": {
+		"hash": "3981c13826d01ea226e3bb6e30a2f4d7",
+		"timestamp": 1771584095222
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2020.promise.d.ts": {
+		"hash": "6dddbc51900a91da20e0b591d18bc49b",
+		"timestamp": 1771584095231
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2020.number.d.ts": {
+		"hash": "2503a9b0275f4a35136a367c8550378d",
+		"timestamp": 1771584095237
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2020.intl.d.ts": {
+		"hash": "6be3581d16fc1b10e027f9ad449df2c9",
+		"timestamp": 1771584095244
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2020.full.d.ts": {
+		"hash": "7be5b6cd2681473ff171e29a14df00dd",
+		"timestamp": 1771584095254
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2020.date.d.ts": {
+		"hash": "7c7119df9fdd0cbf17555352b3aa8445",
+		"timestamp": 1771584095259
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2020.d.ts": {
+		"hash": "0f4648ced400d083ffc0539db36e04f3",
+		"timestamp": 1771584095263
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2020.bigint.d.ts": {
+		"hash": "ebd7efff9ed15e805c449f7e61437241",
+		"timestamp": 1771584095265
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2019.symbol.d.ts": {
+		"hash": "4ba8a64f9046ede10f4c1b09b8c31f05",
+		"timestamp": 1771584095266
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2019.string.d.ts": {
+		"hash": "a18c699082c12720259124cc85f39819",
+		"timestamp": 1771584095268
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2019.object.d.ts": {
+		"hash": "e61d6628beede43eb495f73d9df95c25",
+		"timestamp": 1771584095271
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2019.intl.d.ts": {
+		"hash": "b54c63ca14aaedffd25622d5b3340269",
+		"timestamp": 1771584095273
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2019.full.d.ts": {
+		"hash": "f87915d175f40d17f434f9cf28aba75e",
+		"timestamp": 1771584095275
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2019.d.ts": {
+		"hash": "5795f26508b5e51d094d308020b48e99",
+		"timestamp": 1771584095277
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2019.array.d.ts": {
+		"hash": "ed580bced1b58b7e7f04b6a7afc0c32d",
+		"timestamp": 1771584095278
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2018.regexp.d.ts": {
+		"hash": "34ddd0f1351148bdccfb08a252bb2eaa",
+		"timestamp": 1771584095279
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2018.promise.d.ts": {
+		"hash": "7ca34e4132ac3a1cd67ec03e27dec300",
+		"timestamp": 1771584095282
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2018.intl.d.ts": {
+		"hash": "2e1a65486c5f14b9fb381888f3a7fe52",
+		"timestamp": 1771584095287
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2018.full.d.ts": {
+		"hash": "2a0ddfb15737439d459a7fc20a4decd1",
+		"timestamp": 1771584095290
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2018.d.ts": {
+		"hash": "6b4e60e058279581892af5ff259c6e87",
+		"timestamp": 1771584095293
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2018.asynciterable.d.ts": {
+		"hash": "901aa3f4be33d643fb513d0900d61d75",
+		"timestamp": 1771584095295
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2018.asyncgenerator.d.ts": {
+		"hash": "f4e4e7378bc8b9f271fbc2477608b22f",
+		"timestamp": 1771584095297
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2017.typedarrays.d.ts": {
+		"hash": "8b481c05cde7ab43e300a41782ad4883",
+		"timestamp": 1771584095298
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2017.string.d.ts": {
+		"hash": "49c71536378fb7e900af8c55cd001b9e",
+		"timestamp": 1771584095300
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2017.sharedmemory.d.ts": {
+		"hash": "0105f9a05fb609fa21a5ba9d30324a21",
+		"timestamp": 1771584095303
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2017.object.d.ts": {
+		"hash": "82758d316522fb2ed2ebe0ea19948488",
+		"timestamp": 1771584095305
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2017.intl.d.ts": {
+		"hash": "760a5c66c5d809f7dcea0f448c1d1a64",
+		"timestamp": 1771584095307
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2017.full.d.ts": {
+		"hash": "f4a47ffbda32cf5093ee0ab19d5aa7fc",
+		"timestamp": 1771584095309
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2017.date.d.ts": {
+		"hash": "c35210120fa93ada6b2cea3654f47067",
+		"timestamp": 1771584095310
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2017.d.ts": {
+		"hash": "734e396ffbb424d7ad7bfe571951ce3d",
+		"timestamp": 1771584095312
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2017.arraybuffer.d.ts": {
+		"hash": "b057ece20e09c85a829febec1b7403c5",
+		"timestamp": 1771584095314
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2016.intl.d.ts": {
+		"hash": "69a283c287f34e6b4285d0306dee12ae",
+		"timestamp": 1771584095315
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2016.full.d.ts": {
+		"hash": "bfe14afd87c9ed0b7e5cf3157e26aa13",
+		"timestamp": 1771584095317
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2016.d.ts": {
+		"hash": "120e58ace62b1c78f00d8add8aa4711d",
+		"timestamp": 1771584095318
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2016.array.include.d.ts": {
+		"hash": "6074e602e4057c9c6215dee7c18bed5a",
+		"timestamp": 1771584095319
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2015.symbol.wellknown.d.ts": {
+		"hash": "704286831fe5485b40ae198190b3ca21",
+		"timestamp": 1771584095321
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2015.symbol.d.ts": {
+		"hash": "325c579bbb8bde481cde90a1b8ddf647",
+		"timestamp": 1771584095322
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2015.reflect.d.ts": {
+		"hash": "5c0c109f5e6edde0d3e4fd6bd99d28d4",
+		"timestamp": 1771584095324
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2015.proxy.d.ts": {
+		"hash": "0529fd532c6f6511e8da317f2ce3e892",
+		"timestamp": 1771584095325
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2015.promise.d.ts": {
+		"hash": "d77a038846078b5aacb8c36fe19c9049",
+		"timestamp": 1771584095326
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2015.iterable.d.ts": {
+		"hash": "f6970ddab7ef69100a64a55d1e5c3516",
+		"timestamp": 1771584095328
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2015.generator.d.ts": {
+		"hash": "e892c45f7d83bc3f30d7ce7dc86ec173",
+		"timestamp": 1771584095329
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2015.d.ts": {
+		"hash": "d3a655f73fcec6e4cf0e6a744bad37a1",
+		"timestamp": 1771584095330
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2015.core.d.ts": {
+		"hash": "6e357f762804da201464693a0e20c040",
+		"timestamp": 1771584095331
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.es2015.collection.d.ts": {
+		"hash": "c417014adc475ab5c2ab2222fe35e70a",
+		"timestamp": 1771584095333
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.dom.iterable.d.ts": {
+		"hash": "a323bb3c3037e312c975142911ce4240",
+		"timestamp": 1771584095335
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.dom.d.ts": {
+		"hash": "15d456d118fd6270950a2bc9db1aac99",
+		"timestamp": 1771584095344
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.dom.asynciterable.d.ts": {
+		"hash": "1fa2cb652ddacf87933346f9c241fff2",
+		"timestamp": 1771584095353
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.decorators.legacy.d.ts": {
+		"hash": "d20f09110d112c492f11f388e32dca90",
+		"timestamp": 1771584095355
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.decorators.d.ts": {
+		"hash": "6654ef0ef6b23a68f9841e0448d70eea",
+		"timestamp": 1771584095356
+	},
+	"vscode-extension\\node_modules\\typescript\\lib\\lib.d.ts": {
+		"hash": "f5d0ca48cac5818f85d8a3cf22d6ad60",
+		"timestamp": 1771584095358
+	},
+	"vscode-extension\\node_modules\\@types\\node\\web-globals\\fetch.d.ts": {
+		"hash": "6d46fb7942f6f581697c889aff45a3bf",
+		"timestamp": 1771584095359
+	},
+	"vscode-extension\\node_modules\\@types\\node\\web-globals\\events.d.ts": {
+		"hash": "259a6f043d2e7cd9a30e945d3a1765dc",
+		"timestamp": 1771584095360
+	},
+	"vscode-extension\\node_modules\\@types\\node\\web-globals\\domexception.d.ts": {
+		"hash": "72231786c0a9e0b9872d9b180bb1d4d7",
+		"timestamp": 1771584095361
+	},
+	"vscode-extension\\node_modules\\@types\\node\\web-globals\\abortcontroller.d.ts": {
+		"hash": "d7ce6f56c41cc0918c02328b6a8ac3eb",
+		"timestamp": 1771584095363
+	},
+	"vscode-extension\\node_modules\\@types\\node\\ts5.6\\index.d.ts": {
+		"hash": "3839a6206ff1f62733b1bc52bd4af90a",
+		"timestamp": 1771584095364
+	},
+	"vscode-extension\\node_modules\\@types\\node\\ts5.6\\globals.typedarray.d.ts": {
+		"hash": "19d4f97fd4d5caa44d3f4b8348ff63b5",
+		"timestamp": 1771584095365
+	},
+	"vscode-extension\\node_modules\\@types\\node\\ts5.6\\buffer.buffer.d.ts": {
+		"hash": "625d324d5be1da32a76873cdf0705077",
+		"timestamp": 1771584095366
+	},
+	"vscode-extension\\node_modules\\@types\\node\\timers\\promises.d.ts": {
+		"hash": "a09162dc8924a93739e53bdd445a8e26",
+		"timestamp": 1771584095368
+	},
+	"vscode-extension\\node_modules\\@types\\node\\readline\\promises.d.ts": {
+		"hash": "02900840d7df927964f19c64807802b8",
+		"timestamp": 1771584095370
+	},
+	"vscode-extension\\node_modules\\@types\\node\\stream\\web.d.ts": {
+		"hash": "4d8465ab5da4b0f0914d88f3e993d12f",
+		"timestamp": 1771584095372
+	},
+	"vscode-extension\\node_modules\\@types\\node\\stream\\promises.d.ts": {
+		"hash": "7a32bc44ca7bbaa4ddcf21a400a5a680",
+		"timestamp": 1771584095373
+	},
+	"vscode-extension\\node_modules\\@types\\node\\stream\\consumers.d.ts": {
+		"hash": "ac4e1b886875a021521b672ee3cfb31f",
+		"timestamp": 1771584095374
+	},
+	"vscode-extension\\node_modules\\@types\\node\\fs\\promises.d.ts": {
+		"hash": "b64a1cb075d13a9911a7a330dbebe1c4",
+		"timestamp": 1771584095376
+	},
+	"vscode-extension\\node_modules\\@types\\node\\dns\\promises.d.ts": {
+		"hash": "f9c33f8053a2a4e5f7b6fb0033d3f8e5",
+		"timestamp": 1771584095377
+	},
+	"vscode-extension\\node_modules\\@types\\node\\assert\\strict.d.ts": {
+		"hash": "543d7e122f76fcc38335e560dc9d4505",
+		"timestamp": 1771584095378
+	},
+	"vscode-extension\\node_modules\\@types\\node\\compatibility\\iterators.d.ts": {
+		"hash": "89d8ef6cd706991cc1177a0c486ffc0c",
+		"timestamp": 1771584095380
+	},
+	"vscode-extension\\node_modules\\@types\\node\\compatibility\\indexable.d.ts": {
+		"hash": "abc248fe1f4d232ac70859a6d765f8d6",
+		"timestamp": 1771584095381
+	},
+	"vscode-extension\\node_modules\\@types\\node\\compatibility\\index.d.ts": {
+		"hash": "e5411cb070ee9e1f324bf143173a82e0",
+		"timestamp": 1771584095382
+	},
+	"vscode-extension\\node_modules\\@types\\node\\compatibility\\disposable.d.ts": {
+		"hash": "7a4acc1cee517c8cab69f9caffff6a6d",
+		"timestamp": 1771584095383
+	},
+	"kilo-integration\\tools\\scribe_tool.ts": {
+		"hash": "2ba4456e9dddab6b9403346e8be3f759",
+		"timestamp": 1771585510280
+	},
+	"kilo-integration\\tools\\scribe_tool.js": {
+		"hash": "6abbf04569379da1cf81e1ba93af8fb4",
+		"timestamp": 1771585510282
+	},
+	"kilo-integration\\tools\\scribe_tool.d.ts": {
+		"hash": "ec7d1df180b84004620b14747ff8885c",
+		"timestamp": 1771585510283
+	}
+}

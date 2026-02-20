@@ -40,6 +40,7 @@ import { generateImageTool } from "../tools/GenerateImageTool"
 import { applyDiffTool as applyDiffToolClass } from "../tools/ApplyDiffTool"
 import { validateToolUse } from "../tools/validateToolUse"
 import { codebaseSearchTool } from "../tools/CodebaseSearchTool"
+import { scribeTool } from "../tools/ScribeTool"
 
 import { formatResponse } from "../prompts/responses"
 
@@ -478,6 +479,8 @@ export async function presentAssistantMessage(cline: Task) {
 						return `[${block.name}]`
 					case "switch_mode":
 						return `[${block.name} to '${block.params.mode_slug}'${block.params.reason ? ` because: ${block.params.reason}` : ""}]`
+					case "scribe":
+						return `[${block.name}: ${block.params.action || (block.nativeArgs as any)?.action || "review"} for '${block.params.path || (block.nativeArgs as any)?.path || "./"}']`
 					case "codebase_search": // Add case for the new tool
 						return `[${block.name} for '${block.params.query}']`
 					case "update_todo_list":
@@ -1121,6 +1124,15 @@ export async function presentAssistantMessage(cline: Task) {
 					break
 				case "use_mcp_tool":
 					await useMcpToolTool.handle(cline, block as ToolUse<"use_mcp_tool">, {
+						askApproval,
+						handleError,
+						pushToolResult,
+						removeClosingTag,
+						toolProtocol,
+					})
+					break
+				case "scribe":
+					await scribeTool.handle(cline, block as ToolUse<"scribe">, {
 						askApproval,
 						handleError,
 						pushToolResult,

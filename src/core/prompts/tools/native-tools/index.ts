@@ -23,6 +23,7 @@ import writeToFile from "./write_to_file"
 
 import deleteFile from "./kilocode/delete_file"
 import fastEditFile from "./kilocode/fast_edit_file"
+import scribe from "./scribe"
 
 export { getMcpServerTools } from "./mcp_server"
 export { convertOpenAIToolToAnthropic, convertOpenAIToolsToAnthropic } from "./converters"
@@ -59,6 +60,7 @@ export function getNativeTools(options: NativeToolsOptions = {}): OpenAI.Chat.Ch
 		// kilocode_change start
 		deleteFile,
 		fastEditFile,
+		scribe,
 		// todo:
 		// condenseTool,
 		// newRuleTool,

@@ -1270,6 +1270,8 @@ export interface ClineSayTool {
 		| "runSlashCommand"
 		| "updateTodoList"
 		| "deleteFile" // kilocode_change: Handles both files and directories
+		| "scribe" // kilocode_change
+	action?: string // kilocode_change
 	path?: string
 	diff?: string
 	content?: string

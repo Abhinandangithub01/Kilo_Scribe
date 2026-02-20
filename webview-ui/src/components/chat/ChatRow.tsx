@@ -707,6 +707,20 @@ export const ChatRowContent = ({
 					</>
 				)
 			// kilocode_change end
+			// kilocode_change end
+			case "scribe":
+				return (
+					<>
+						<div style={headerStyle}>
+							<PocketKnife className="w-4 shrink-0" aria-label="Scribe tool icon" />
+							<span style={{ fontWeight: "bold" }}>
+								{tool.action === "review"
+									? t("chat:scribe.wantsToReview", { path: tool.path || "./" })
+									: t("chat:scribe.wantsToGenerate", { path: tool.path || "./" })}
+							</span>
+						</div>
+					</>
+				)
 			case "readFile":
 				// Check if this is a batch file permission request
 				const isBatchRequest = message.type === "ask" && tool.batchFiles && Array.isArray(tool.batchFiles)
