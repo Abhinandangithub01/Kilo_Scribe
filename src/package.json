@@ -727,7 +727,7 @@
 		"p-limit": "^6.2.0",
 		"p-map": "^7.0.3",
 		"p-retry": "^7.1.0",
-		"p-wait-for": "^5.0.2",
+		"p-wait-for": "^6.0.0",
 		"partial-json": "^0.1.7",
 		"pdf-parse": "^1.1.1",
 		"pkce-challenge": "^5.0.0",
